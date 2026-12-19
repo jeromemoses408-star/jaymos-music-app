@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d1c">
+<title>JAYMOS AI Music</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#100d1c;color:white;font-family:Arial,sans-serif;padding:22px}
+header{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:27px;font-weight:900;color:#c49aff}
+.logo span{color:white}
+.tag{color:#aaa;font-size:12px}
+h1{font-size:32px;margin-top:55px}
+h1 span{color:#bb8aff}
+p{color:#aaa;line-height:1.6}
+.card{background:#201a30;border:1px solid #3b3050;border-radius:18px;padding:18px;margin-top:24px}
+label{display:block;margin:17px 0 9px;font-weight:bold}
+textarea,input,select{width:100%;background:#120f1c;border:1px solid #514365;color:white;padding:14px;border-radius:10px;font-size:15px}
+textarea{height:115px;resize:vertical}
+button{width:100%;padding:16px;border:0;border-radius:12px;background:linear-gradient(90deg,#a45bff,#e05acb);color:white;font-weight:bold;font-size:16px;margin-top:20px}
+.small{font-size:12px;color:#888}
+.track{padding:15px;background:#201a30;border-radius:12px;margin-top:12px}
+footer{text-align:center;color:#777;margin-top:45px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">JAYMOS<span> AI</span></div>
+<div class="tag">MUSIC STUDIO 🎵</div>
+</header>
+
+<h1>Create your <span>own sound.</span></h1>
+<p>Turn your imagination into music. Create songs, beats and melodies with AI.</p>
+
+<div class="card">
+<h2>🎧 Music Generator</h2>
+
+<label>Describe your song</label>
+<textarea id="prompt" placeholder="Describe the song you want to create..."></textarea>
+
+<label>Music style</label>
+<select id="style">
+<option>Afrobeats</option>
+<option>Reggae</option>
+<option>Dancehall</option>
+<option>Hip Hop</option>
+<option>Gospel</option>
+<option>R&B</option>
+<option>Pop</option>
+<option>PNG Island Music</option>
+</select>
+
+<label>Song title</label>
+<input id="title" placeholder="Enter your song title">
+
+<button onclick="generate()">🎵 CREATE MY MUSIC</button>
+<p class="small">Music generation requires a connected AI music service.</p>
+</div>
+
+<div class="card">
+<h2>🎼 My Music Studio</h2>
+<div class="track">🎵 Your generated songs will appear here.</div>
+</div>
+
+<footer>
+JAYMOS AI MUSIC © 2026<br>
+Created with imagination.
+</footer>
+
+<script>
+function generate(){
+let p=document.getElementById('prompt').value.trim();
+let s=document.getElementById('style').value;
+let t=document.getElementById('title').value.trim();
+if(!p){alert('Please describe your song first.');return;}
+let request=(t?t+'. ':'')+p+' Style: '+s;
+window.location.href='https://suno.com/create';
+}
+</script>
+</body>
+</html>
