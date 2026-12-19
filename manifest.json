@@ -1,0 +1,12 @@
+
+{
+  "name": "JAYMOS AI MUSIC",
+  "short_name": "JAYMOS",
+  "description": "Create original music with JAYMOS AI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100d1c",
+  "theme_color": "#100d1c"
+}
